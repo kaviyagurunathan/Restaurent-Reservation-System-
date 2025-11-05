@@ -1,0 +1,64 @@
+.landing-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  text-align: center;
+  padding: 0 20px;
+  color: #ea962f;
+  animation: fadeIn 1.5s ease;
+  background: transparent;
+}
+
+.typing-effect {
+  font-size: 3rem;
+  color: #222;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #333;
+  width: 0;
+  animation: typing 3s steps(30, end) forwards, blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+.landing-wrapper h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #b69505;
+}
+
+.landing-wrapper p {
+  font-size: 1.2rem;
+  color: #dfc658;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.landing-wrapper button {
+  padding: 14px 32px;
+  background-color: #fa9d11;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.landing-wrapper button:hover {
+  background-color: #000;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

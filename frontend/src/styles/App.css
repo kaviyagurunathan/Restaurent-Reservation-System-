@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixid=M3w5MTMyMXwwfDF8c2VhcmNofDJ8fG1lbnUlMjB0YWJsZXxlbnwwfHx8fDE3MTc3MTcwODh8MA&ixlib=rb-4.0.3&q=85') no-repeat center center fixed;
+  background-size: cover;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5); /* optional soft dark overlay for better readability */
+  z-index: -1;
+}
+h1 {
+  text-align: center;
+  color: #fff;
+  font-size: 48px;
+  margin-top: 40px;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.7);
+}
